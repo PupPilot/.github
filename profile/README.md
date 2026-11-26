@@ -7,7 +7,7 @@
   </a>
 </p>
 
-<p align="center"><strong>The AI front office and phone system for veterinary clinics.</strong></p>
+<p align="center"><strong>The AI front office and communication system for veterinary clinics.</strong></p>
 
 <p align="center">
   <a href="https://www.puppilot.co">Website</a> ·
